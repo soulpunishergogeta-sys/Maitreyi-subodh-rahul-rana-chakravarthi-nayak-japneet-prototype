@@ -1,0 +1,899 @@
+
+I am developing an AI-powered workforce intelligence and skills management platform called:
+
+SKILLVERSE – A Living Workforce Intelligence Ecosystem
+
+I have imported my existing SKILLVERSE project from Lovable into Google AI Studio. Your task is to continue developing this existing application and transform it into a comprehensive, integrated workforce intelligence platform.
+
+IMPORTANT: DO NOT START FROM SCRATCH.
+
+==================================================
+1. FIRST: INSPECT THE EXISTING APPLICATION
+==================================================
+
+Before making any changes:
+
+1. Analyse the complete existing codebase, project structure, components, pages, styling, database schema, authentication, integrations and existing functionality.
+2. Identify the frontend framework, backend architecture, database and external services currently being used.
+3. Understand which features are already implemented and which are incomplete.
+4. Preserve all existing working functionality, UI components, design language, branding and data.
+5. Do not replace the existing backend or database simply because you prefer another technology.
+6. Do not delete existing tables, data, components or features.
+7. Identify potential compatibility issues before implementing new features.
+
+If the existing application uses Supabase or Lovable Cloud, preserve the existing integration wherever possible.
+
+Do not expose API keys, authentication tokens, passwords or other secrets in frontend code or GitHub.
+
+After inspection, provide a brief architecture assessment and implementation plan. Then proceed with implementation in a controlled manner.
+
+==================================================
+2. PRODUCT VISION
+==================================================
+
+SKILLVERSE should function as an integrated workforce intelligence ecosystem connecting employees, HR, Learning and Development (L&D), managers and internal recruiters.
+
+The platform should automate and connect:
+
+- Skill Inventory
+- Competency Inventory
+- Capability Inventory
+- Skill and Competency Mapping
+- Digital Skills Passport
+- Skill Gap Analysis
+- Career Development
+- Internal Talent Marketplace
+- Predictive Workforce Planning
+- Learning and Development
+- Gamification and Employee Engagement
+- Workforce Intelligence Dashboards
+
+The central idea is to create a living system where employee skills are continuously updated, validated, mapped to organisational requirements and used to support workforce planning and internal mobility.
+
+All modules must share data. This must not become a collection of disconnected dashboards.
+
+==================================================
+3. USER ROLES AND ACCESS
+==================================================
+
+Create role-based access with the following roles:
+
+A. EMPLOYEE
+- Personal dashboard
+- Digital Skills Passport
+- Update skills and submit evidence
+- Career skill tree
+- Career development recommendations
+- Internal job marketplace
+- Personalised Career Quests
+- Learning progress
+- Gamification and achievements
+- Notifications
+
+B. HR ADMIN
+- Workforce intelligence dashboard
+- Employee skills inventory
+- Competency inventory
+- Capability inventory
+- Skill mapping and gap analysis
+- Workforce demand forecasting
+- Internal talent marketplace administration
+- Employee development monitoring
+- Reports and analytics
+
+C. L&D ADMIN
+- Learning catalogue
+- Course-to-skill mapping
+- Career Quest creation and management
+- Learning pathway management
+- Assessment management
+- Mentor allocation
+- Employee development tracking
+- Learning effectiveness analytics
+
+D. MANAGER
+- Team skills overview
+- Team capability gaps
+- Employee skill validation
+- Development plan approval
+- Career Quest progress
+- Internal mobility recommendations
+- Team workforce planning
+
+E. RECRUITER
+- Internal vacancy creation
+- Candidate skill matching
+- Internal applicant review
+- Candidate skill alignment reports
+- Application tracking
+
+Implement appropriate permissions so that users only access information relevant to their roles.
+
+==================================================
+4. SKILLVERSE CORE: SKILLS AND COMPETENCY MANAGEMENT
+==================================================
+
+Build a connected skill and workforce intelligence architecture.
+
+A. SKILL INVENTORY
+
+Maintain a centralised catalogue of organisational skills.
+
+Each skill should contain:
+- Skill ID
+- Skill name
+- Description
+- Skill category
+- Technical or behavioural classification
+- Related competencies
+- Relevant job roles
+- Proficiency levels
+- Related learning resources
+- Skill demand classification
+
+Employees should be able to add skills through a simple form.
+
+Include:
+- Skill name
+- Experience
+- Proficiency level
+- Last used
+- Relevant projects
+- Certifications
+- Supporting evidence
+- Employee comments
+
+B. COMPETENCY INVENTORY
+
+Create a separate competency framework.
+
+A competency should represent the ability to apply knowledge and skills effectively in a professional context.
+
+Include:
+- Competency name
+- Description
+- Associated skills
+- Behavioural indicators
+- Proficiency levels
+- Relevant roles
+- Assessment criteria
+
+C. CAPABILITY INVENTORY
+
+Create an organisational capability framework.
+
+Capabilities should represent what the organisation or business unit can collectively deliver.
+
+Map capabilities to:
+- Business functions
+- Strategic objectives
+- Required competencies
+- Required skills
+- Current workforce availability
+- Future workforce requirements
+
+D. SKILL AND COMPETENCY MAPPING
+
+Create an interconnected mapping system:
+
+Employee → Skills → Competencies → Capabilities → Job Roles → Career Paths.
+
+Allow HR administrators to map multiple skills to competencies and competencies to capabilities.
+
+Include visual mapping and relationship views.
+
+E. DIGITAL SKILLS PASSPORT
+
+Every employee must have an individual Digital Skills Passport.
+
+Include:
+- Personal and professional profile
+- Current skills
+- Proficiency levels
+- Competencies
+- Certifications
+- Learning history
+- Project experience
+- Validated skills
+- Skill development history
+- Career interests
+- Development recommendations
+
+Clearly distinguish between:
+1. Self-declared
+2. Evidence submitted
+3. Manager validated
+4. Independently assessed
+5. Due for reassessment
+
+A self-declared skill must never automatically become a verified skill.
+
+==================================================
+5. INTERACTIVE CAREER SKILL TREE
+==================================================
+
+Build a visually engaging, interactive career skill tree.
+
+Employees should be able to explore potential career paths and understand what skills they need to acquire.
+
+The skill tree should display:
+
+- Green: Verified or mastered skills
+- Blue: Skills currently being developed
+- Amber: Skill gaps
+- Grey: Skills not yet unlocked
+
+Show:
+- Current skills
+- Target-role skills
+- Missing competencies
+- Required proficiency levels
+- Learning dependencies
+- Alternative career paths
+- Estimated development journey
+
+Allow employees to select a target role and see the skills and competencies required to become better aligned with that role.
+
+Include a visual progression system.
+
+Important: Skill alignment does not guarantee promotion or job selection.
+
+==================================================
+6. INTERNAL TALENT MARKETPLACE
+==================================================
+
+Build an integrated internal job marketplace.
+
+The objective is to help organisations identify internal employees who may be suitable for newly available positions before immediately looking externally.
+
+A. INTERNAL JOB DATABASE
+
+Allow authorised recruiters and HR administrators to create vacancies.
+
+Each vacancy should contain:
+- Job title
+- Job description
+- Department
+- Location
+- Reporting manager
+- Required skills
+- Preferred skills
+- Required proficiency levels
+- Required competencies
+- Experience requirements
+- Number of vacancies
+- Application deadline
+- Employment type
+- Status
+
+B. INTELLIGENT EMPLOYEE-JOB MATCHING
+
+Automatically compare employee Skills Passports against vacancy requirements.
+
+Evaluate:
+- Current skill alignment
+- Proficiency alignment
+- Competency alignment
+- Transferable skills
+- Experience alignment
+- Missing skills
+- Development requirements
+
+Create three matching categories:
+
+1. READY NOW
+The employee currently demonstrates sufficient alignment with the job requirements.
+
+2. NEAR READY
+The employee has substantial alignment but needs development in specific skills or competencies.
+
+3. DEVELOPMENT OPPORTUNITY
+The employee has some transferable skills but requires more substantial development.
+
+Display an understandable match score with a breakdown of how it was calculated.
+
+For every match, show:
+- Matching skills
+- Missing skills
+- Proficiency gaps
+- Transferable skills
+- Recommended learning actions
+- Suggested Career Quest
+
+C. AUTOMATIC VACANCY ALERTS
+
+Whenever a new internal vacancy is published:
+
+1. Evaluate relevant employee Skills Passports.
+2. Identify employees whose current or potential skills align with the vacancy.
+3. Categorise them as Ready Now or Near Ready.
+4. Generate personalised notifications.
+5. Include the job title, department, match information, missing skills and application link.
+
+Avoid sending duplicate notifications for the same vacancy.
+
+Allow employees to control their notification preferences.
+
+D. INTERNAL APPLICATION PROCESS
+
+Employees should be able to:
+- View available internal vacancies.
+- Review their match score.
+- Understand their skill gaps.
+- Save opportunities.
+- Apply for vacancies.
+- Track application status.
+- Explore development opportunities.
+
+Do not automatically reject candidates based on an AI-generated match score.
+
+AI matching must support human decision-making, not replace recruitment decisions.
+
+==================================================
+7. PREDICTIVE WORKFORCE PLANNING
+==================================================
+
+Build a predictive workforce intelligence module for HR.
+
+The objective is to identify future talent requirements and potential skill shortages before they become organisational problems.
+
+Analyse available data such as:
+
+- Historical vacancies
+- Recruitment trends
+- Attrition
+- Retirement projections, where available
+- Workforce demographics
+- Business growth
+- Organisational expansion
+- Technology adoption
+- Automation
+- Existing employee skills
+- Current capabilities
+- Business strategy
+- Future role requirements
+
+A. WORKFORCE DEMAND FORECASTING
+
+Provide workforce projections for:
+
+- 6 months
+- 1 year
+- 2 years
+- 3 years
+
+Forecast:
+- Future role demand
+- Future skill demand
+- Potential skill shortages
+- Current skill supply
+- Future skill supply
+- Internal reskilling opportunities
+- Potential external hiring requirements
+
+B. SCENARIO PLANNING
+
+Allow HR to explore different scenarios:
+
+1. Business expansion
+2. Increased automation
+3. New technology adoption
+4. Organisational restructuring
+5. Workforce reduction
+6. New business capabilities
+
+C. PREDICTIVE DASHBOARD
+
+Include:
+- Current versus projected workforce demand
+- Skill demand trends
+- Critical skill shortages
+- Surplus skills
+- Internal talent availability
+- Reskilling opportunities
+- External hiring requirements
+
+Use clear charts, graphs and visualisations.
+
+D. FORECASTING INTEGRITY
+
+Do not invent historical data or claim forecasting accuracy without evidence.
+
+Clearly distinguish:
+- Actual organisational data
+- Forecasted values
+- Scenario-based projections
+- Assumptions
+- Confidence levels
+- Data limitations
+
+If sufficient historical data is unavailable, provide an illustrative scenario model that HR can configure. Clearly label all illustrative data.
+
+==================================================
+8. AI-POWERED CAREER QUESTS
+==================================================
+
+Build a personalised Career Quest system powered by Learning and Development.
+
+This is one of the most important modules of SKILLVERSE.
+
+The purpose is to convert skill gaps into structured development journeys.
+
+A. QUEST GENERATION
+
+When an employee identifies a target role or is matched with a Near Ready internal vacancy, generate a personalised Career Quest.
+
+Each quest should include:
+
+- Target job role
+- Current skill profile
+- Required skill profile
+- Identified skill gaps
+- Current proficiency
+- Target proficiency
+- Learning objectives
+- Recommended courses
+- Practical projects
+- Mentorship opportunities
+- Assessments
+- Milestones
+- Estimated duration
+- Completion criteria
+- XP and badges
+
+B. QUEST JOURNEY
+
+Create a structured development journey:
+
+Step 1: Identify skill gaps.
+
+Step 2: Recommend relevant learning resources.
+
+Step 3: Enrol the employee in appropriate courses.
+
+Step 4: Assign practical projects or workplace assignments.
+
+Step 5: Provide mentorship or manager support.
+
+Step 6: Conduct assessments.
+
+Step 7: Submit evidence of skill application.
+
+Step 8: Validate acquired skills.
+
+Step 9: Update the Digital Skills Passport.
+
+Step 10: Recalculate the employee's alignment with relevant internal vacancies.
+
+C. QUEST PROGRESSION
+
+Employees should be able to:
+- Start a Career Quest.
+- View milestones.
+- Access learning resources.
+- Track completion.
+- Submit assignments.
+- Upload evidence.
+- Request feedback.
+- View progress.
+- Earn achievements.
+
+Include a progress bar and milestone-based journey.
+
+D. QUEST EXAMPLES
+
+Create illustrative Career Quests for roles such as:
+
+- People Analytics Specialist
+- HR Business Partner
+- Talent Acquisition Specialist
+- Learning and Development Specialist
+- HR Operations Analyst
+- Workforce Planning Analyst
+
+Example:
+
+An employee wants to become a People Analytics Specialist.
+
+Current skills:
+- Excel: Advanced
+- Power BI: Intermediate
+- SQL: Beginner
+- Python: Beginner
+- Statistics: Intermediate
+
+Target requirements:
+- Excel: Advanced
+- Power BI: Advanced
+- SQL: Intermediate
+- Python: Intermediate
+- Statistics: Advanced
+
+The system identifies gaps and generates a Career Quest involving:
+- Advanced Power BI learning
+- SQL training
+- Python fundamentals
+- Applied statistics
+- A workforce analytics project
+- Final practical assessment
+
+After successful assessment and validation, the employee's Skills Passport is updated and job alignment is recalculated.
+
+Important: Completing a course alone must not automatically increase an employee's verified proficiency. Require relevant assessments or supporting evidence.
+
+==================================================
+9. L&D ADMINISTRATION PORTAL
+==================================================
+
+Create a dedicated L&D dashboard.
+
+L&D administrators should be able to:
+
+- Create Career Quests.
+- Edit learning pathways.
+- Upload or add learning resources.
+- Map courses to skills.
+- Map courses to competencies.
+- Set learning objectives.
+- Create assessments.
+- Assign mentors.
+- Approve development plans.
+- Monitor employee progress.
+- Validate assessment outcomes.
+- Track skill development.
+- Measure learning effectiveness.
+
+Include analytics such as:
+- Quest enrolment
+- Quest completion
+- Skill proficiency improvement
+- Assessment performance
+- Learning hours
+- Skill gaps closed
+- Employee development progress
+- Learning effectiveness
+
+Allow L&D administrators to see which learning interventions are helping close organisational skill gaps.
+
+==================================================
+10. GAMIFICATION AND EMPLOYEE ENGAGEMENT
+==================================================
+
+Integrate gamification throughout the platform.
+
+Include:
+
+- XP points
+- Skill badges
+- Learning streaks
+- Achievement levels
+- Career milestones
+- Development challenges
+- Weekly quests
+- Leaderboards
+- Personal progress indicators
+
+Example badges:
+- Data Explorer
+- Digital Pioneer
+- Learning Champion
+- Problem Solver
+- Skill Master
+- Career Pathfinder
+
+Reward meaningful development, assessed learning and verified skills rather than simply adding self-declared skills.
+
+Avoid encouraging unhealthy competition.
+
+Allow employees to control optional public leaderboard participation.
+
+==================================================
+11. NOTIFICATIONS AND NUDGES
+==================================================
+
+Create a central notification system.
+
+Generate notifications for:
+
+- New matching internal vacancies
+- Skill gaps identified
+- Career Quest recommendations
+- Upcoming learning milestones
+- Pending assessments
+- Manager validation requests
+- Certification expiry
+- New learning opportunities
+- Completed quests
+- Updated Skills Passport
+- Relevant workforce development opportunities
+
+Notifications should be personalised, useful and non-repetitive.
+
+Allow users to manage notification preferences.
+
+==================================================
+12. DASHBOARDS AND USER EXPERIENCE
+==================================================
+
+Create a modern, polished and enterprise-grade interface.
+
+Maintain the existing SKILLVERSE branding and design language wherever possible.
+
+The application should feel like a professional HR technology product, not a generic admin template.
+
+EMPLOYEE DASHBOARD:
+
+Display:
+- Welcome section
+- Skills Passport summary
+- Skill development progress
+- Career readiness
+- Recommended Career Quests
+- Internal job opportunities
+- Notifications
+- XP and achievements
+- Career skill tree
+
+HR DASHBOARD:
+
+Display:
+- Total workforce
+- Skills distribution
+- Competency distribution
+- Capability gaps
+- Critical skill shortages
+- Internal talent availability
+- Internal mobility opportunities
+- Workforce demand forecasts
+- Reskilling opportunities
+- Employee development trends
+
+L&D DASHBOARD:
+
+Display:
+- Active Career Quests
+- Employee enrolments
+- Completion rates
+- Skills being developed
+- Skill gaps closed
+- Learning effectiveness
+- Assessment outcomes
+- Employees requiring support
+
+RECRUITER DASHBOARD:
+
+Display:
+- Active internal vacancies
+- Matching internal candidates
+- Ready Now candidates
+- Near Ready candidates
+- Candidate skill alignment
+- Internal applications
+- Application status
+
+MANAGER DASHBOARD:
+
+Display:
+- Team skills overview
+- Team capability gaps
+- Pending validation requests
+- Development plans
+- Employee learning progress
+- Internal mobility opportunities
+
+==================================================
+13. DATABASE AND DATA RELATIONSHIPS
+==================================================
+
+Inspect the existing database first.
+
+Extend the current schema rather than replacing it.
+
+Ensure the platform has appropriate entities and relationships for:
+
+- Users
+- Employees
+- Roles and permissions
+- Skills Master
+- Competencies Master
+- Capabilities Master
+- Employee Skills
+- Skill Evidence
+- Certifications
+- Role Requirements
+- Career Pathways
+- Career Quests
+- Quest Milestones
+- Learning Resources
+- Course Skill Mapping
+- Assessments
+- Assessment Results
+- Mentorship
+- Development Plans
+- Internal Vacancies
+- Job Skill Requirements
+- Employee Job Matches
+- Internal Applications
+- Workforce Forecasts
+- Workforce Scenarios
+- Gamification Records
+- Notifications
+- Validation Records
+
+Use appropriate relational structures, constraints and indexes.
+
+Ensure that updates to an employee's validated Skills Passport are reflected in relevant job matches, workforce supply analytics and development recommendations.
+
+Use secure server-side processing for AI operations and sensitive business logic.
+
+==================================================
+14. AI FUNCTIONALITY
+==================================================
+
+Integrate AI where it provides meaningful value.
+
+Potential AI features:
+
+1. Extract skills from employee project descriptions and uploaded evidence.
+2. Suggest standardised skills from free-text descriptions.
+3. Map skills to relevant competencies.
+4. Identify skill gaps against target roles.
+5. Recommend personalised learning pathways.
+6. Generate Career Quests.
+7. Explain employee-job matching results.
+8. Summarise organisational skill shortages.
+9. Generate workforce planning insights.
+10. Suggest internal reskilling opportunities.
+
+AI outputs must be explainable and editable.
+
+Never allow AI to silently overwrite verified employee records.
+
+Provide human review for important decisions, especially skill validation, recruitment and employee development.
+
+If an AI API integration is not configured, build the complete interface and a clearly labelled demonstration mode rather than pretending that a real AI operation has occurred.
+
+==================================================
+15. DATA, DEMONSTRATION AND TESTING
+==================================================
+
+The application should be demonstrable even if a live organisational database is not available.
+
+Create realistic sample data for demonstration purposes.
+
+Include:
+- Sample employees
+- Sample departments
+- Sample skills
+- Sample competencies
+- Sample capabilities
+- Sample internal vacancies
+- Sample Career Quests
+- Sample learning resources
+- Sample workforce forecasts
+
+Clearly label all sample data as DEMO DATA.
+
+Create a functional end-to-end demonstration:
+
+1. An employee updates their Skills Passport.
+2. The employee submits evidence for a skill.
+3. A manager validates the skill.
+4. A new internal vacancy is published.
+5. SKILLVERSE identifies relevant employees.
+6. Employees receive matching notifications.
+7. A Near Ready employee receives a Career Quest recommendation.
+8. The employee enrols in the quest.
+9. L&D approves the development plan.
+10. The employee completes learning milestones.
+11. The employee submits project evidence.
+12. The skill is assessed and validated.
+13. The Skills Passport is updated.
+14. Job alignment is recalculated.
+15. HR dashboards reflect the updated workforce skill supply.
+
+All important interactions should work in the demonstration.
+
+Do not create buttons that do nothing.
+
+Do not display fabricated success messages for actions that have not actually completed.
+
+==================================================
+16. DESIGN AND TECHNICAL REQUIREMENTS
+==================================================
+
+- Preserve the existing application architecture wherever possible.
+- Use reusable components.
+- Maintain responsive layouts for desktop, tablet and mobile.
+- Ensure consistent navigation.
+- Use clear typography and professional colour combinations.
+- Use interactive charts and meaningful visualisations.
+- Provide search, sorting and filtering where appropriate.
+- Include loading, empty, success and error states.
+- Validate all forms.
+- Maintain secure authentication and authorisation.
+- Protect employee information.
+- Avoid exposing sensitive workforce information to unauthorised users.
+- Ensure that database operations are reliable.
+- Implement appropriate error handling.
+- Avoid breaking existing features.
+
+Do not introduce unnecessary paid services or external dependencies.
+
+==================================================
+17. IMPLEMENTATION APPROACH
+==================================================
+
+Implement this as an integrated extension of the existing SKILLVERSE application.
+
+Work in the following order:
+
+PHASE 1: Inspect the existing project and preserve its functionality.
+
+PHASE 2: Review the database and establish the required data relationships.
+
+PHASE 3: Implement the connected Skills, Competency, Capability and Skills Passport modules.
+
+PHASE 4: Implement the Internal Talent Marketplace and employee-job matching.
+
+PHASE 5: Implement Career Quests and the L&D administration portal.
+
+PHASE 6: Implement predictive workforce planning and analytics.
+
+PHASE 7: Integrate gamification, notifications and AI-assisted functionality.
+
+PHASE 8: Connect all modules and test the complete end-to-end workflow.
+
+After each phase:
+- Check for errors.
+- Test existing functionality.
+- Test newly implemented functionality.
+- Verify database interactions.
+- Fix issues before proceeding.
+
+Do not sacrifice existing working features to implement new ones.
+
+If a feature requires an external API, database configuration or credentials that are unavailable, explain the requirement and implement the remaining functionality without exposing secrets.
+
+==================================================
+18. FINAL EXPECTATION
+==================================================
+
+The final product should be a unified, functional SKILLVERSE platform.
+
+It should connect:
+
+EMPLOYEE SKILLS
+        ↓
+SKILLS PASSPORT
+        ↓
+COMPETENCY MAPPING
+        ↓
+CAPABILITY INVENTORY
+        ↓
+SKILL GAP ANALYSIS
+        ↓
+INTERNAL TALENT MARKETPLACE
+        ↓
+CAREER QUESTS AND L&D
+        ↓
+VALIDATED SKILL DEVELOPMENT
+        ↓
+UPDATED WORKFORCE INTELLIGENCE
+        ↓
+PREDICTIVE WORKFORCE PLANNING
+
+The platform should help organisations understand:
+
+1. What skills do we currently have?
+2. What skills do we need?
+3. Where are our skill gaps?
+4. Which employees can fill internal vacancies?
+5. Which employees can become suitable through reskilling?
+6. What should L&D invest in?
+7. What capabilities will we need in the future?
+8. How can we reduce unnecessary external hiring through internal talent development?
+
+The ultimate objective is to transform SKILLVERSE from a conventional skills database into an intelligent, continuously evolving workforce planning and internal talent development ecosystem.
+
+Begin by inspecting the existing project. Preserve what already works, identify the implementation plan, and then execute the development systematically.
